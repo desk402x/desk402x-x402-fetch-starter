@@ -1,0 +1,38 @@
+{
+  "name": "@desk402x/x402-fetch-starter",
+  "version": "0.1.3",
+  "private": false,
+  "description": "Create an x402 Fetch client in less than 2 minutes!",
+  "type": "module",
+  "bin": {
+    "create-x402-fetch": "bin/create.js"
+  },
+  "files": [
+    "template/**",
+    "bin/**",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "x402",
+    "fetch",
+    "typescript",
+    "coinbase",
+    "starter",
+    "template",
+    "example"
+  ],
+  "author": "desk402x",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/desk402xNetwork/x402-fetch-starter"
+  },
+  "config": {
+    "x402FetchVersion": "0.6.6"
+  }
+}
